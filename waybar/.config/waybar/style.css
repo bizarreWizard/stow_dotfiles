@@ -32,18 +32,13 @@ tooltip label {
 }
 
 #workspaces button {
-    padding: 0 6px;
-    margin: 2px 2px;
-    background: rgba(34, 34, 34, 1);
+    padding: 2px 0px;
+    margin: 0px 0px;
     color: gray;
-    border: 1px solid rgba(44, 44, 44, 1);
-    border-radius: 0;
 }
 
 #workspaces button.active {
     color: white;
-    background: rgba(40, 85, 119, 1);
-    border: 1px solid rgba(62, 106, 139, 1);
 }
 
 #mode {

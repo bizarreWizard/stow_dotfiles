@@ -83,7 +83,7 @@
     "max-length": 50,
   },
   "hyprland/workspaces": {
-    "format": "{icon}",
+    "format": "[{icon}]",
     "format-window-separator": "",
     /*
     "persistent-workspaces": {
