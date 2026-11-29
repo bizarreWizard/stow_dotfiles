@@ -1,5 +1,10 @@
 @import url("specific.css");
 
+* {
+    font-family: "Iosevka Fixed Extended";
+    background: transparent;
+}
+
 .modules-right {
     padding-right: 10px;
 }
