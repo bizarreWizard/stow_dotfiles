@@ -1,3 +1,60 @@
+// SECTION : doom specific.el example
+
+(setq doom-font (font-spec :family "Iosevka Fixed Light Extended" :size 16.0))
+
+(setq initial-frame-alist '((width . 110) (height . 35)))
+
+// SECTION : hyprland specific.lua example
+
+hl.config({
+    xwayland = {
+        force_zero_scaling = true,
+    },
+    input = {
+        kb_options = "ctrl:nocaps",
+    },
+})
+
+hl.monitor({
+    output = "eDP-1",
+    mode = "1920x1200@60",
+    scale = 1
+})
+
+// SECTION : waybar specific.css example
+
+* {
+    font-family: "Iosevka Fixed Extended";
+    font-size: 18px;
+    background: transparent;
+}
+
+// SECTION : waybar specific.jsonc example
+
+{
+    "network": {
+        "interface": "wlan0"
+    },
+    "modules-right": [
+        "custom/separator", 
+        "cpu", 
+        "custom/separator", 
+        "memory", 
+        "custom/separator", 
+        "network", 
+        "custom/separator", 
+        "battery",
+        "custom/separator", 
+        "disk",
+        "custom/separator", 
+        "pulseaudio",
+        "custom/separator", 
+        "clock"
+    ]
+}
+
+// SECTION : old examples
+
 * {
     border: none;
     border-radius: 0;
@@ -23,8 +80,3 @@ monitor=,1920x1200@60,auto,auto
     "custom/separator", 
     "clock"
 ]
-
-
-(setq doom-font (font-spec :family "Iosevka Fixed Light Extended" :size 16.0))
-
-(setq initial-frame-alist '((width . 110) (height . 35)))
