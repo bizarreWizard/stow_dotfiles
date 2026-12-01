@@ -8,6 +8,7 @@ return {
 			"python",
 			"latex",
 			"lua",
+            "asm",
 		})
 	end,
 }
