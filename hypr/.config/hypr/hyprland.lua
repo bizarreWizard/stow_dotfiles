@@ -109,7 +109,7 @@ hl.bind(mainMod .. " + CTRL + backslash", hl.dsp.exec_cmd("grim - | wl-copy"))
 hl.bind(mainMod .. " + CTRL + SHIFT + backslash", hl.dsp.exec_cmd("grim -g \"$(slurp -d)\" - | wl-copy"))
 
 hl.bind(mainMod .. " + SHIFT + F", hl.dsp.exec_cmd("firefox"))
-hl.bind(mainMod .. " + SHIFT + S", hl.dsp.exec_cmd("steam"))
+hl.bind(mainMod .. " + SHIFT + S", hl.dsp.exec_cmd("GDK_DPI_SCALE=1.2 steam"))
 -- hl.bind(mainMod .. " + SHIFT + E", hl.dsp.exec_cmd("emacs"))
 hl.bind(mainMod .. " + SHIFT + E", hl.dsp.exec_cmd("emacsclient -c"))
 hl.bind(mainMod .. " + SHIFT + CTRL + E", hl.dsp.exec_cmd("emacs --init-directory .minimal-emacs.d"))
